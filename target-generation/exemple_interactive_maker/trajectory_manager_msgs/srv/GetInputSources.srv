@@ -1,0 +1,3 @@
+---
+string[] available_sources
+string active_source
